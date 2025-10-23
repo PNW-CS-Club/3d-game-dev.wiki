@@ -3,7 +3,7 @@
 * Select template
 * Determine how to begin development
 ### This Meeting Discussion
-* Went over pull and pull requests on GitHub for those that did not know how to, as well as how to create branches in and merge to origin as well
+* Went over push and pull requests on GitHub for those that did not know how to, as well as how to create branches in and merge to origin as well
 * Went through the template code as well as the editor in Unity Hub to determine how to utilize the current template
   - For now, we will test the template further and determine if we will continue using it or shift our focus to a different template
 
